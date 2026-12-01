@@ -5,7 +5,7 @@ A Claude Code plugin that turns a raw talking-head clip into a 60-90 second capt
 ## Install (Claude Code)
 
 ```
-/plugin marketplace add twiss-io/video-tools
+/plugin marketplace add twiss-io/authority-house-rachel-video
 /plugin install video@twiss-video
 ```
 
