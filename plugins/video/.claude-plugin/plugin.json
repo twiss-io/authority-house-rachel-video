@@ -1,0 +1,19 @@
+{
+  "name": "video",
+  "version": "1.0.0",
+  "description": "Twiss video editing workflows — /video:reel-edit turns a raw talking-head clip into a 60-90 s vertical reel: tight cuts, word-timed captions, type-on-footage overlays, sound and music, in the house style",
+  "author": {
+    "name": "Twiss"
+  },
+  "repository": "https://github.com/twiss-io/video-tools",
+  "license": "UNLICENSED",
+  "keywords": [
+    "twiss",
+    "video",
+    "reels",
+    "instagram",
+    "captions",
+    "ffmpeg",
+    "whisper"
+  ]
+}

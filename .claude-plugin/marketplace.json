@@ -1,0 +1,13 @@
+{
+  "name": "twiss-video",
+  "owner": {
+    "name": "Twiss"
+  },
+  "plugins": [
+    {
+      "name": "video",
+      "source": "./plugins/video",
+      "description": "Twiss video editing — turn a raw talking-head clip into a captioned vertical reel in the house style"
+    }
+  ]
+}
